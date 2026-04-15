@@ -1,0 +1,309 @@
+
+*{
+    box-sizing: border-box;
+}
+
+.bodynote{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #303030;
+    color: white;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.body {
+ margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('../imagens/fundo.png');
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+        margin: 0;
+}
+.texto-centro {
+    text-align: center;
+}
+
+/*  MENU */
+.menu-navegacao {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 15px;
+    background-color: #383737;
+}
+
+.menu-navegacao li {
+    position: relative;
+}
+
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu-navegacao a:hover {
+    color:#8d7297;
+}
+/* SUBMENU */
+.submenu {
+    display: none; /* PARA COMECAR ESCONDIDO*/
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background-color: #444;
+    padding: 0;
+    min-width: 150px;
+}
+
+.submenu li a {
+    padding: 3px;
+    font-weight: normal;
+}
+
+.submenu li a:hover {
+  background-color: #8d7297;
+  color: white;
+  border-radius: 5px;
+}
+
+.menu-navegacao li:hover .submenu {
+    display: block;
+    padding: 3px;
+}
+
+
+/* CARRINHO */
+.container-carrinho {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+}
+
+.icone-carrinho {
+    width: 35px;
+    color: white;
+}
+
+
+/* descricao do produto */
+.card-produto h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    width: 260px;
+    max-width: 100%;
+}
+
+.nome-produto {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+.preco {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: #dcdcdc;
+    margin-bottom: 15px;
+}
+
+/* CARDS PRODUTOS */
+.container-produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
+}
+.container-produtos a{
+ text-decoration: none;
+ color: inherit;
+}
+
+
+
+.card-produto {
+    text-decoration: none; 
+    background-color: #3a3a3a;
+    width: 260px;
+    max-width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+    display: flex;
+    border: 1px solid transparent;
+    flex-direction: column;
+    align-items: center;
+    min-height: 400px; 
+}
+/* ANIMACAO CARD */
+.card-produto:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+    border: 1px solid #8d7297;
+}
+
+
+/* IMAGEM */
+.card-produto img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+
+/* IMAGEM ANIMACAO */
+.imagem-container {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.imagem-container img {
+    width: 100%;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.imagem-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.card-produto:hover .imagem-hover {
+    opacity: 1;
+}
+
+.card-produto:hover .imagem-principal {
+    opacity: 0;
+}
+
+/* BOTAO */
+.botao {
+   display: inline-block;
+    margin-top: auto; 
+    padding: 10px 20px;
+    width: 100%;
+    text-align: center;
+    background-color: #702f88;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #8d7297;
+}
+
+/* ========a============== CONTATO ================== */
+.link-contato {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #702f88;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.link-contato:hover {
+    background-color: #8d7297;
+}
+
+
+.linha {
+    height: 2px;
+    background-color: #8d7297; /* cor da linha */
+    margin: 20px 0;
+    width: 100%;
+}
+
+/*====================== CSS PARA PAGINA PRODUTO ======================*/
+
+        .imagem-produto {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        }
+
+        /* Botão do Carrinho */
+        .botao-carrinho {
+            padding: 10px 20px;
+        }
+
+        /* Seção do Vídeo Promocional */
+        .container-video {
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            flex-direction: column;
+        }
+        .reprodutor-video {
+              width: 100%;
+              height: auto;
+              max-width: 100%;
+        }
+
+
+
+/* RODAPÉ */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 5px 0; 
+    background-color: #383737;
+    color: white;
+    margin-top: auto; 
+}
+
+footer p {
+    font-size: 14px;
+
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px){
+  .menu-navegacao{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .container-produtos{
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .card-produto{
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
